@@ -1,4 +1,4 @@
-The Infineon forks follows the same [workflow](https://github.com/micropython/micropython/wiki/DevelWorkflow) as the official repository, and it is intended to be a mere copy of the micropython/master in the long term.
+The Infineon forks follows the same [workflow](https://github.com/micropython/micropython/wiki) as the official repository, and it is intended to be a mere copy of the micropython/master in the long term.
 
 Additional branches are made available in order to support early stages of the PSoC6 port development, and clustering future maintenance contribution prior final merge into the MicroPython upstream repository. 
 
