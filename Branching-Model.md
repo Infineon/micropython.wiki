@@ -8,4 +8,5 @@ To provide that functionality, the following permanent branches are implemented:
  1 to 1 copy of the [`micropython/master`](https://github.com/micropython/micropython/tree/master). Daily synched with [`micropython/master`](https://github.com/micropython/micropython/tree/master) branch.
 - [`ports-psoc6-main`](https://github.com/Infineon/micropython/tree/ports-psoc6-main) : 
 Any Infineon PSoC6 port contribution prior PR to upstream. [`micropython/master`](https://github.com/micropython/micropython/tree/master) is daily rebased into this branch. 
+
 Includes supporting synch workflows and other irrelevant changes in the official project. This entails creating dedicated PR branches removing any changes not relevant to the official MicroPython repository.
